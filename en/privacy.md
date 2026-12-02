@@ -1,6 +1,6 @@
 # Obsyd Privacy Policy
 
-*Last updated: December 1, 2026*
+*Last updated: December 2, 2026*
 
 *This is an English translation of the French privacy policy ([Politique de confidentialité](https://obsyd.eu/confidentialite.html)), provided for convenience. If there is any difference between the two versions, the French version prevails.*
 
@@ -69,6 +69,7 @@ All profile information is optional. You can change or remove it at any time in 
 ### Obsyd Premium subscription (see section 5)
 
 - Technical identifier of your account (not your email), history of your purchases sent by Apple and end date of your subscription.
+- Creator code: if you enter a creator code in the app (the code of a content creator who introduced you to Obsyd), this code and the date you entered it are saved with your account.
 
 ### Contact
 
@@ -127,6 +128,8 @@ This data is used only to manage your subscription (Premium access, "Restore pur
 
 You can manage or cancel your subscription in your App Store settings (Settings › your name › Subscriptions), or from the Premium page in the app.
 
+**Offer codes and creator codes**: on the Premium page, "I have a code" lets you enter a code. If it is a creator code, it is checked and saved with your account (code and date, only one code per account), then the official Apple window opens to redeem the matching offer (for example, one month free). Any other code is only checked to make sure it is not a creator code (it is not saved) and is then sent to Apple, which alone validates offer codes. Creator codes are used only to count, for each creator, the sign-ups and subscriptions they brought in, in order to pay their commission. **Creators only ever receive totals: never your identity or any data about you.**
+
 ## 6. Data kept only on your phone
 
 These items never leave your phone, unless you choose to share them yourself:
@@ -154,6 +157,7 @@ These items never leave your phone, unless you choose to share them yourself:
 | Seasons: progress, tiers and rewards | Performance of the service (contract) |
 | Manage your Premium subscription: check your access, restore your purchases | Performance of the service (contract) |
 | Track subscriptions overall (number of subscribers, revenue) and keep the business's accounts | Legitimate interest (running the business) and legal obligations |
+| Creator codes: save the code you entered and calculate creators' commissions (totals only) | Legitimate interest (running the business) |
 | Moderation: banned-words filter, reports, blocks | Legitimate interest (user safety) and legal obligations |
 | Reply to your messages sent to contact@obsyd.eu | Legitimate interest (replying to your request) and legal obligations (exercise of your rights) |
 | Technical connection logs | Legitimate interest (security and proper operation of the service) |
@@ -163,11 +167,11 @@ Your data is never sold, used for advertising or shared with third parties for c
 
 ## 8. Who can see your data
 
-- **Only you**: email, account language, profile, weigh-ins, measurements, sets, workout notes, runs and walks, calories, water, programs and the tracking of their cycles, meal plans, planner, custom exercises, details of your XP, season progress and Premium tiers earned, blocks, subscription status.
+- **Only you**: email, account language, profile, weigh-ins, measurements, sets, workout notes, runs and walks, calories, water, programs and the tracking of their cycles, meal plans, planner, custom exercises, details of your XP, season progress and Premium tiers earned, blocks, subscription status, creator code entered.
 - **All logged-in users**: your username and public appearance (avatar, color, badge style, profile frame, showcased badge), except people you have blocked or who have blocked you.
 - **Your friends and the members of your clubs**: your activities (records, completed workouts, completed challenges, ranks reached) and the related reactions; your rank number (unless you hide it in Settings); your public profile, which also shows your Gold and Legendary badges and your number of season medals. Badges related to weight or hydration never appear on it.
 - **The members of your clubs**: your leaderboard score and your progress in challenges, as totals (and your username if you are the MVP of the week, meaning the best score of the previous week); in a team challenge, your contribution to the shared total (for example "12 km"). Your clubs' XP and rank are shown as totals: your personal contribution to a club's XP is only shown to you.
-- **The publisher**: reports, only for moderation; technical logs, only in case of a technical or security problem; the emails you send; the subscription history in the RevenueCat dashboard, only to manage subscriptions and answer your requests.
+- **The publisher**: reports, only for moderation; technical logs, only in case of a technical or security problem; the emails you send; the subscription history in the RevenueCat dashboard, only to manage subscriptions and answer your requests; the number of sign-ups and subscriptions per creator code, only to pay creators' commissions.
 
 The details of your runs and walks (route, location, pace, times), your steps, water, measurements, photos, RPE, workout notes, your programs' cycles, your adapted nutrition, your body map and your subscription status are never shared with other users. Your runs and walks only count as totals in the club challenges you choose to join.
 
