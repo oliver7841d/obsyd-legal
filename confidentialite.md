@@ -1,6 +1,6 @@
 # Politique de confidentialité d'Obsyd
 
-*Dernière mise à jour : 5 novembre 2026*
+*Dernière mise à jour : 2 décembre 2026*
 
 Cette politique explique quelles données Obsyd collecte, pourquoi, qui peut les voir, combien de temps elles sont conservées et quels sont tes droits. Elle s'applique conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés.
 
@@ -19,6 +19,7 @@ Toutes les informations de profil sont facultatives. Tu peux les modifier ou les
 - Adresse email et mot de passe. Le mot de passe est chiffré : personne ne peut le lire, pas même l'éditeur.
 - Dates d'inscription, de confirmation de ton adresse email et de dernière connexion.
 - Codes et liens temporaires envoyés par email (confirmation de ton adresse, changement d'adresse, mot de passe oublié). Ils sont à usage unique et expirent rapidement.
+- Langue de ton compte (français ou anglais), enregistrée à l'inscription et mise à jour quand tu changes la langue de l'application, pour t'envoyer ces emails dans ta langue.
 
 ### Profil (privé)
 
@@ -42,14 +43,16 @@ Toutes les informations de profil sont facultatives. Tu peux les modifier ou les
 - Programmes, plans alimentaires et planning que tu crées.
 - Exercices personnels que tu crées : nom, groupe musculaire, type d'exercice et description facultative.
 - Semaines protégées par le joker de régularité.
+- Suivi du cycle de tes programmes (fonctionnalité Premium « programme qui évolue ») : date de début du cycle, date de début d'une semaine de décharge acceptée, et date avant laquelle aucune nouvelle proposition ne t'est faite. Rien n'est modifié dans tes programmes sans ta validation.
 
 ### Rang et succès
 
 - Badges obtenus et leur date. Ton rang et ton expérience (XP) ne sont pas stockés : ils sont recalculés à partir de ton activité.
+- Saisons : ta progression dans la saison du mois (jours actifs, paliers atteints) est recalculée à partir de ton activité. Seuls les paliers Premium que tu obtiens (saison, palier, date) sont enregistrés, pour que leurs récompenses te restent acquises.
 
 ### Fonctionnalités sociales
 
-- Pseudo public et apparence publique : avatar dessiné, couleur d'avatar, style de pastille de rang, badge mis en vitrine.
+- Pseudo public et apparence publique : avatar dessiné, couleur d'avatar, style de pastille de rang, cadre de profil (récompense de saison) et badge mis en vitrine.
 - Liste d'amis et demandes d'amis.
 - Activités générées automatiquement : records battus, séances terminées, défis réussis, rangs atteints.
 - Réactions (🔥 💪) que tu envoies.
@@ -64,6 +67,7 @@ Toutes les informations de profil sont facultatives. Tu peux les modifier ou les
 ### Abonnement Obsyd Premium (voir section 5)
 
 - Identifiant technique de ton compte (pas ton email), historique de tes achats transmis par Apple et date de fin de ton abonnement.
+- Code créateur : si tu saisis dans l'application le code d'un créateur de contenu qui t'a fait découvrir Obsyd, ce code et la date de saisie sont enregistrés avec ton compte.
 
 ### Contact
 
@@ -84,6 +88,8 @@ Ton poids, tes mensurations, ton alimentation, ton eau, tes infos physiques, ton
 Obsyd ne te demande aucune donnée médicale (maladie, blessure, traitement). Seules la note de séance et la description de tes exercices personnels, facultatives et libres, peuvent en contenir si tu choisis d'en écrire.
 
 Pour les classements et défis des clubs dont tu es membre, seuls des totaux sur la période sont partagés : nombre de séances terminées, de séries et volume soulevé ; pour les défis auxquels tu participes, aussi les kilomètres parcourus, le nombre et la durée totale de tes sorties, tes jours actifs et l'XP gagnée pendant le défi. Jamais le détail de tes séries, ton poids, ni le parcours, la position, l'allure ou l'horaire de tes sorties.
+
+Certaines fonctionnalités Premium utilisent ces données pour faire des calculs dans l'application, sans rien enregistrer de plus : la nutrition adaptée à ta journée (objectif de calories ajusté selon tes séances et tes sorties du jour), la carte du corps (muscles travaillés sur une période) et l'analyse de tes programmes (exercices qui stagnent, décharge ou suite proposées).
 
 Aucune donnée de santé n'est transmise à Apple ni à RevenueCat.
 
@@ -120,14 +126,19 @@ Ces données servent uniquement à gérer ton abonnement (accès Premium, « Res
 
 Tu gères ou annules ton abonnement dans les réglages de l'App Store (Réglages › ton nom › Abonnements), ou depuis la page Premium de l'application.
 
+**Codes d'offre et codes créateur** : sur la page Premium, « J'ai un code » te permet de saisir un code. S'il s'agit d'un code créateur, il est vérifié et enregistré avec ton compte (code et date, un seul code par compte), puis la fenêtre officielle d'Apple s'ouvre pour activer l'offre correspondante (par exemple un mois offert). Tout autre code est seulement vérifié pour s'assurer que ce n'est pas un code créateur (il n'est pas enregistré), puis transmis à Apple, qui est seul à valider les codes d'offre. Les codes créateur servent uniquement à compter, pour chaque créateur, les inscriptions et les abonnements qu'il a apportés, afin de lui verser sa commission. **Les créateurs ne reçoivent jamais que des totaux : jamais ton identité ni aucune donnée te concernant.**
+
 ## 6. Données gardées uniquement sur ton téléphone
 
 Ces éléments ne quittent jamais ton téléphone, sauf si tu choisis toi-même de les partager :
 
 * les photos de progression (voir ci-dessus) ;
-* les réglages du calculateur de disques et ton objectif de pas ;
+* les réglages du calculateur de disques (en kilos et en livres) et ton objectif de pas ;
+* la langue et les unités d'affichage (métriques ou impériales) choisies dans l'application ; les valeurs saisies en unités impériales sont converties et enregistrées en kilos, kilomètres, centimètres et millilitres, comme les autres ;
+* les remplacements d'exercices « Machine prise ? » du jour, oubliés dès le lendemain ;
+* le réglage de la nutrition adaptée à ta journée (activée ou désactivée) ;
 * l'image du récap, créée au moment où tu la partages et envoyée uniquement là où tu choisis (ton pseudo, ton avatar et l'évolution de ton poids n'y figurent que si tu actives les options correspondantes) ;
-* quelques repères d'affichage (par exemple, le fait que l'explication sur l'accès à la position t'a déjà été montrée, ou le dernier rang vu de tes clubs) ;
+* quelques repères d'affichage (par exemple, le fait que l'explication sur l'accès à la position ou l'écran de choix de la langue t'ont déjà été montrés, le dernier rang vu de tes clubs, le dernier palier de saison annoncé, ou les défis de club déjà fêtés) ;
 * pendant une sortie de course ou de marche, une copie temporaire de ses totaux (type, heure de départ, durée, distance et calories, sans aucune position), qui permet de retrouver la sortie si l'app est fermée par erreur ; elle est effacée dès que la sortie est terminée ou abandonnée, et oubliée au bout de 12 heures ;
 * la session qui garde ta connexion ouverte ;
 * la copie temporaire de ton statut d'abonnement (voir section 5).
@@ -136,13 +147,15 @@ Ces éléments ne quittent jamais ton téléphone, sauf si tu choisis toi-même 
 
 | Utilisation | Base légale |
 | --- | --- |
-| Créer et gérer ton compte, confirmer ton adresse email, réinitialiser ton mot de passe | Exécution du service (contrat) |
+| Créer et gérer ton compte, confirmer ton adresse email, réinitialiser ton mot de passe, t'écrire dans ta langue | Exécution du service (contrat) |
 | Suivre tes séances, ta course, ta nutrition et ta progression ; calculer tes statistiques, ton rang et tes badges ; enregistrer tes exercices personnels | Exécution du service (contrat) |
 | Données de santé (poids, mensurations, alimentation, eau, infos physiques, entraînement, ressenti) | Consentement explicite |
-| Adapter les programmes, plans et calculs proposés (besoins caloriques, programme sur mesure, coach calories) | Consentement explicite (données de santé) et exécution du service |
-| Fonctionnalités sociales : amis, fil d'actualité, clubs, classements, défis individuels et collectifs, rangs de club, profil public | Exécution du service (contrat) |
+| Adapter les programmes, plans et calculs proposés (besoins caloriques, programme sur mesure, coach calories, nutrition adaptée à ta journée, programme qui évolue, carte du corps) | Consentement explicite (données de santé) et exécution du service |
+| Fonctionnalités sociales : amis, fil d'actualité, clubs, classements, MVP de la semaine, défis individuels et collectifs, rangs de club, profil public | Exécution du service (contrat) |
+| Saisons : progression, paliers et récompenses | Exécution du service (contrat) |
 | Gérer ton abonnement Premium : vérifier ton accès, restaurer tes achats | Exécution du service (contrat) |
 | Suivre globalement les abonnements (nombre d'abonnés, revenus) et tenir la comptabilité de l'activité | Intérêt légitime (gestion de l'activité) et obligations légales |
+| Codes créateur : enregistrer le code que tu as saisi et calculer les commissions des créateurs (totaux uniquement) | Intérêt légitime (gestion de l'activité) |
 | Modération : filtre de mots interdits, signalements, blocages | Intérêt légitime (sécurité des utilisateurs) et obligations légales |
 | Répondre à tes messages envoyés à contact@obsyd.eu | Intérêt légitime (répondre à ta demande) et obligations légales (exercice de tes droits) |
 | Journaux techniques de connexion | Intérêt légitime (sécurité et bon fonctionnement du service) |
@@ -152,18 +165,18 @@ Tes données ne sont jamais vendues, ni utilisées à des fins publicitaires, ni
 
 ## 8. Qui peut voir tes données
 
-- **Toi uniquement** : email, profil, pesées, mensurations, séries, notes de séance, sorties, calories, eau, programmes, plans alimentaires, planning, exercices personnels, détail de ton XP, blocages, statut d'abonnement.
-- **Tous les utilisateurs connectés** : ton pseudo et ton apparence publique (avatar, couleur, style de pastille, badge en vitrine), sauf les personnes que tu as bloquées ou qui t'ont bloqué.
-- **Tes amis et les membres de tes clubs** : tes activités (records, séances terminées, défis réussis, rangs atteints) et les réactions associées ; ton numéro de rang (sauf si tu le masques dans Paramètres) ; ton profil public, qui montre en plus tes badges Or et Légendaires. Les badges liés au poids ou à l'hydratation n'y apparaissent jamais.
-- **Les membres de tes clubs** : ton score au classement et ta progression dans les défis, sous forme de totaux ; dans un défi collectif, ton apport au total commun (par exemple « 12 km »). L'XP de tes clubs et leur rang sont affichés sous forme de totaux : ton apport personnel à l'XP d'un club n'est affiché qu'à toi.
-- **L'éditeur** : les signalements, uniquement pour la modération ; les journaux techniques, uniquement en cas de problème technique ou de sécurité ; les emails que tu lui envoies ; l'historique d'abonnement dans le tableau de bord RevenueCat, uniquement pour gérer les abonnements et répondre à tes demandes.
+- **Toi uniquement** : email, langue du compte, profil, pesées, mensurations, séries, notes de séance, sorties, calories, eau, programmes et suivi de leurs cycles, plans alimentaires, planning, exercices personnels, détail de ton XP, progression dans les saisons et paliers Premium obtenus, blocages, statut d'abonnement, code créateur saisi.
+- **Tous les utilisateurs connectés** : ton pseudo et ton apparence publique (avatar, couleur, style de pastille, cadre de profil, badge en vitrine), sauf les personnes que tu as bloquées ou qui t'ont bloqué.
+- **Tes amis et les membres de tes clubs** : tes activités (records, séances terminées, défis réussis, rangs atteints) et les réactions associées ; ton numéro de rang (sauf si tu le masques dans Paramètres) ; ton profil public, qui montre en plus tes badges Or et Légendaires et ton nombre de médailles de saison. Les badges liés au poids ou à l'hydratation n'y apparaissent jamais.
+- **Les membres de tes clubs** : ton score au classement et ta progression dans les défis, sous forme de totaux (et ton pseudo si tu es le MVP de la semaine, c'est-à-dire le meilleur score de la semaine précédente) ; dans un défi collectif, ton apport au total commun (par exemple « 12 km »). L'XP de tes clubs et leur rang sont affichés sous forme de totaux : ton apport personnel à l'XP d'un club n'est affiché qu'à toi.
+- **L'éditeur** : les signalements, uniquement pour la modération ; les journaux techniques, uniquement en cas de problème technique ou de sécurité ; les emails que tu lui envoies ; l'historique d'abonnement dans le tableau de bord RevenueCat, uniquement pour gérer les abonnements et répondre à tes demandes ; le nombre d'inscriptions et d'abonnements par code créateur, uniquement pour verser les commissions des créateurs.
 
-Le détail de tes sorties de course et de marche (parcours, position, allure, horaires), tes pas, ton eau, tes mensurations, tes photos, ton RPE, tes notes de séance et ton statut d'abonnement ne sont jamais partagés avec les autres utilisateurs. Tes sorties ne comptent que sous forme de totaux dans les défis de club auxquels tu choisis de participer.
+Le détail de tes sorties de course et de marche (parcours, position, allure, horaires), tes pas, ton eau, tes mensurations, tes photos, ton RPE, tes notes de séance, les cycles de tes programmes, ta nutrition adaptée, ta carte du corps et ton statut d'abonnement ne sont jamais partagés avec les autres utilisateurs. Tes sorties ne comptent que sous forme de totaux dans les défis de club auxquels tu choisis de participer.
 
 ## 9. Hébergement, sous-traitants et services tiers
 
 - **Supabase Pte. Ltd.** (65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513) : hébergement de la base de données et de l'authentification, sur des serveurs situés en Irlande (Union européenne). Supabase agit en tant que sous-traitant, encadré par un contrat de traitement des données.
-- **Resend** : envoi des emails liés à ton compte (confirmation d'adresse, changement d'adresse, mot de passe oublié). Il reçoit uniquement ton adresse email et le contenu de ces emails, envoyés depuis noreply@obsyd.eu.
+- **Resend** : envoi des emails liés à ton compte (confirmation d'adresse, changement d'adresse, mot de passe oublié). Il reçoit uniquement ton adresse email et le contenu de ces emails (écrits dans la langue de ton compte), envoyés depuis noreply@obsyd.eu.
 - **OVHcloud (France)** : hébergement du nom de domaine obsyd.eu et de la boîte mail contact@obsyd.eu.
 - **Open Food Facts** (base alimentaire ouverte et collaborative, sous licence ODbL) : quand tu scannes ou saisis un code-barres, seul le numéro du code-barres lui est envoyé pour retrouver le produit. Aucune donnée de compte, de profil ou de santé ne lui est transmise.
 - **GitHub Pages** : hébergement des pages légales et de la page de confirmation d'adresse sur obsyd.eu. Comme tout site web, il reçoit les informations techniques de ta visite (adresse IP, navigateur) quand tu ouvres une de ces pages. Aucune donnée de compte ne lui est envoyée.
