@@ -38,6 +38,10 @@ In the app: Profile → Settings (⚙️) → Privacy → "Get my data".
 
 The subscription is managed by Apple: iPhone Settings → your name → Subscriptions → Obsyd. To cancel without being charged for the next period, do it at least 24 hours before it renews. After changing phones, tap "Restore purchases" on the Premium screen of the app.
 
+### How do I use a creator code or an offer code?
+
+In the app: Profile → Obsyd Premium → "I have a code", just below the trial button. Type the code (for example a creator's code), then tap "Apply": the Apple window opens with the offer, and you just need to confirm. Only one creator code can be linked to an account. Apple offers a code's offer to people who are not already subscribed to Obsyd Premium.
+
 ### Why does Obsyd ask for "Always" location access?
 
 This access lets the app keep tracking a run or walk that you started while your phone is locked or while you listen to music. It is not required: without it, tracking works while Obsyd stays on screen. Your location is only used during a run in progress and is never saved or sent.
