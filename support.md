@@ -1,5 +1,7 @@
 # Support Obsyd
 
+*[English version](https://obsyd.eu/en/support.html)*
+
 Une question, un problème ou une idée pour améliorer l'app ? Écris-nous à [contact@obsyd.eu](mailto:contact@obsyd.eu). Nous répondons dans les meilleurs délais, en général sous 2 jours ouvrés.
 
 Pour nous aider à te répondre vite, indique si possible le modèle de ton téléphone et une capture d'écran du problème. N'envoie jamais ton mot de passe.
@@ -29,6 +31,14 @@ Dans l'app : Profil → Paramètres (⚙️) → Confidentialité → « Recevoi
 ### Comment gérer ou annuler mon abonnement Obsyd Premium ?
 
 L'abonnement est géré par Apple : Réglages de l'iPhone → ton nom → Abonnements → Obsyd. Pour l'annuler sans être débité de la période suivante, fais-le au moins 24 heures avant son renouvellement. Après un changement de téléphone, touche « Restaurer mes achats » sur l'écran Premium de l'app.
+
+### Comment utiliser un code créateur ou un code d'offre ?
+
+Dans l'app : Profil → Obsyd Premium → « J'ai un code », juste sous le bouton d'essai. Tape le code (par exemple le code d'un créateur), puis « Valider » : la fenêtre d'Apple s'ouvre avec l'offre, il ne reste qu'à confirmer. Un seul code créateur peut être lié à un compte. L'offre d'un code est proposée par Apple aux personnes qui ne sont pas déjà abonnées à Obsyd Premium.
+
+### Comment changer la langue ou les unités ?
+
+Dans l'app : Profil → Paramètres (⚙️) → « Langue » (français ou anglais) et « Unités » (métriques : kg, km, cm ; impériales : lb, mi, ft). Le changement d'unités ne modifie que l'affichage : tes données restent les mêmes.
 
 ### Pourquoi Obsyd demande l'accès à la position « Toujours » ?
 
