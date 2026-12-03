@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obsyd – Gym, running & nutrition</title>
+<meta name="description" content="Obsyd: strength training, running, nutrition and friends in one iPhone app. Free on the App Store.">
+<meta property="og:title" content="Obsyd – Gym, running & nutrition">
+<meta property="og:description" content="Strength training, running, nutrition and friends in one iPhone app. Free on the App Store.">
+<meta property="og:url" content="https://obsyd.eu/app">
+<meta name="theme-color" content="#0D0D0D">
+<style>
+  :root { --rouge: #E63946; --fond: #0D0D0D; --texte: #F2F2F5; --gris: #9A9AA3; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh; padding: 32px 22px;
+    background-image: radial-gradient(circle at 50% 38%, rgba(230,57,70,0.22), rgba(13,13,13,0) 55%);
+  }
+  main { width: 100%; max-width: 380px; text-align: center; }
+  .logo { width: 132px; height: 132px; margin: 0 auto 18px; display: block; filter: drop-shadow(0 0 24px rgba(230,57,70,0.45)); }
+  h1 { font-size: 40px; letter-spacing: 8px; font-weight: 700; margin-bottom: 6px; padding-left: 8px; }
+  .slogan { color: var(--gris); font-size: 15px; letter-spacing: 1px; margin-bottom: 22px; }
+  .texte { font-size: 17px; line-height: 1.5; margin-bottom: 28px; }
+  ul { list-style: none; text-align: left; margin: 0 auto 30px; display: inline-block; }
+  li { font-size: 15px; line-height: 1.5; margin: 6px 0; color: var(--texte); }
+  li::before { content: "◆"; color: var(--rouge); margin-right: 10px; font-size: 11px; position: relative; top: -2px; }
+  .bouton {
+    display: block; width: 100%;
+    background: var(--rouge); color: #fff; text-decoration: none;
+    font-size: 18px; font-weight: 700; padding: 17px 20px; border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(230,57,70,0.45);
+  }
+  .bouton:active { transform: scale(0.98); }
+  .gratuit { color: var(--gris); font-size: 13px; margin-top: 12px; }
+  .aide {
+    display: none; margin-top: 24px; padding: 14px 16px; border-radius: 12px;
+    border: 1px solid #2E2E35; background: #111114; font-size: 14px; line-height: 1.5; text-align: left;
+  }
+  .aide b { color: var(--texte); }
+  .copier {
+    margin-top: 10px; width: 100%; padding: 11px; border-radius: 10px; border: 1px solid #2E2E35;
+    background: #1A1A1F; color: var(--texte); font-size: 14px; font-family: inherit;
+  }
+  footer { margin-top: 34px; font-size: 12px; color: var(--gris); }
+  footer a { color: var(--gris); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="300 130 460 780" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <polygon points="558,150 372,298 576,455" fill="#55555F"/>
+    <polygon points="558,150 735,385 576,455" fill="#373740"/>
+    <polygon points="372,298 318,650 576,455" fill="#3E3E48"/>
+    <polygon points="735,385 668,770 576,455" fill="#1C1C20"/>
+    <polygon points="318,650 470,885 576,455" fill="#232328"/>
+    <polygon points="470,885 668,770 576,455" fill="#111115"/>
+    <g stroke="#4A4A55" stroke-width="3" fill="none">
+      <line x1="576" y1="455" x2="372" y2="298"/><line x1="576" y1="455" x2="558" y2="150"/>
+      <line x1="576" y1="455" x2="735" y2="385"/><line x1="576" y1="455" x2="318" y2="650"/>
+      <line x1="576" y1="455" x2="470" y2="885"/><line x1="576" y1="455" x2="668" y2="770"/>
+    </g>
+    <line x1="372" y1="298" x2="558" y2="150" stroke="#F2F2F5" stroke-width="7" stroke-linecap="round"/>
+    <polyline points="318,650 470,885 668,770 735,385" stroke="#E63946" stroke-width="8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+
+  <h1>OBSYD</h1>
+  <p class="slogan" data-t="slogan">Gym · Running · Nutrition</p>
+  <p class="texte" data-t="texte">Your workouts, calories, runs and friends in one app.</p>
+
+  <ul>
+    <li data-t="p1">50 ready-to-use programs</li>
+    <li data-t="p2">Calorie &amp; macro tracking</li>
+    <li data-t="p3">GPS running, even with your phone locked</li>
+    <li data-t="p4">Clubs, challenges, ranks &amp; monthly seasons</li>
+  </ul>
+
+  <a class="bouton" id="bouton" href="https://apps.apple.com/app/id6823189996" data-t="bouton">Download on the App Store</a>
+  <p class="gratuit" data-t="gratuit">Free on iPhone · Premium optional</p>
+
+  <div class="aide" id="aide">
+    <span data-t="aide">The App Store doesn't open? Tap <b>···</b> at the top right, then <b>Open in browser</b>.</span>
+    <button class="copier" id="copier" type="button" data-t="copier">Copy the link</button>
+  </div>
+
+  <footer>
+    <a href="https://obsyd.eu/en/support.html" id="lienSupport" data-t="support">Support</a> ·
+    <a href="https://obsyd.eu/en/privacy.html" id="lienPrivacy" data-t="privacy">Privacy</a> ·
+    contact@obsyd.eu
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var lien = "https://apps.apple.com/app/id6823189996";
+    var fr = /^fr\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || "");
+    if (fr) {
+      var textes = {
+        slogan: "Muscu · Course · Nutrition",
+        texte: "Tes séances, tes calories, tes sorties et tes amis dans une seule app.",
+        p1: "50 programmes prêts à l'emploi",
+        p2: "Suivi des calories et des macros",
+        p3: "Course GPS, même téléphone verrouillé",
+        p4: "Clubs, défis, rangs et saisons mensuelles",
+        bouton: "Télécharger sur l'App Store",
+        gratuit: "Gratuit sur iPhone · Premium en option",
+        aide: "L'App Store ne s'ouvre pas ? Touche <b>···</b> en haut à droite, puis <b>Ouvrir dans le navigateur</b>.",
+        copier: "Copier le lien",
+        support: "Assistance",
+        privacy: "Confidentialité"
+      };
+      document.documentElement.lang = "fr";
+      document.title = "Obsyd – Muscu, course et nutrition";
+      var els = document.querySelectorAll("[data-t]");
+      for (var i = 0; i < els.length; i++) {
+        var cle = els[i].getAttribute("data-t");
+        if (textes[cle]) els[i].innerHTML = textes[cle];
+      }
+      document.getElementById("lienSupport").href = "https://obsyd.eu/support.html";
+      document.getElementById("lienPrivacy").href = "https://obsyd.eu/confidentialite.html";
+    }
+
+    // Navigateurs intégrés (TikTok, Instagram, Facebook, Snapchat) : afficher l'aide.
+    var ua = navigator.userAgent || "";
+    if (/musical_ly|TikTok|Bytedance|Instagram|FBAN|FBAV|Snapchat/i.test(ua)) {
+      document.getElementById("aide").style.display = "block";
+    }
+
+    document.getElementById("copier").addEventListener("click", function () {
+      var bouton = this;
+      var ok = function () { bouton.textContent = fr ? "Lien copié ✓" : "Link copied ✓"; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lien).then(ok, function () { window.prompt("", lien); });
+      } else {
+        window.prompt("", lien);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
